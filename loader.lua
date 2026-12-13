@@ -1,7 +1,7 @@
 -- Kovak HUB v19 - loader
 -- CONFIGURE AQUI: usuário, repo e branch onde VOCÊ subiu os 10 arquivos.
 -- Se o usuário do GitHub for outro, todos os módulos dão 404 até corrigir isto.
-local GITHUB_USER = "ShadowTheTrueAura"
+local GITHUB_USER = "Kovak-HUB"
 local GITHUB_REPO = "kovak-hub"
 local GITHUB_BRANCH = "main"
 
